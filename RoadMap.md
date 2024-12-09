@@ -1,0 +1,1 @@
+Se implementaran mejoras de acuerdo a las peticiones de los clientes conforme el uso de la aplicacion y sistema de Gestión de Inventario
