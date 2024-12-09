@@ -1,6 +1,8 @@
 Para que el Sistema funcione instalar Apache NetBeans ultima versión disponible.
 Configurar y bajar server TomCat versión 10 para que el Jakarta sea compatible.
 Descargar e Instalar Xampp como servidor local para la Base de Datos.
+![image](https://github.com/user-attachments/assets/c405dea7-9a44-4e1e-b28f-28cbe90b8df3)
+
 
 Las pruebas manualmente se ejecutaran abriendo el Sistema en Apache NetBeans y compilar el programa.
 Después ejecutar el programa y automáticamente el sistema abrirá la aplicacion y Sistema de Gestión de Inventario en una pagina Web.
